@@ -14,32 +14,6 @@ self-contained plugin with no external dependencies.
 - **Type**: Textpattern plugin (public-side)
 - **License**: GPL-2.0
 
-## Project Structure
-
-```text
-.
-├── cwh_hobo.php               # Main plugin file (single-file plugin)
-├── manifest.json              # Plugin metadata for package managers
-├── test_plugin.php            # Unit tests (executable PHP script, mocks Textpattern)
-├── tests/integration/         # Integration tests against real Textpattern releases
-├── zem_tpl.php                # Plugin compiler (Textpattern compiler)
-├── README.md                  # User documentation
-├── CHANGELOG.md               # Version history (maintained by release-please)
-├── LICENSE                    # GPL-2.0 license
-├── CODEOWNERS                 # GitHub code ownership
-├── release-please-config.json # release-please settings
-├── .release-please-manifest.json # Current released version (don't edit by hand)
-├── .markdownlint-cli2.yaml    # markdownlint ignores (CHANGELOG.md)
-├── .pre-commit-config.yaml    # Local pre-commit hook configuration
-└── .github/
-    ├── dependabot.yml         # Dependency update automation (Actions + pre-commit)
-    └── workflows/
-        ├── test.yml           # Unit tests and build check
-        ├── integration.yml    # Integration tests on real Textpattern + MariaDB
-        ├── markdownlint.yml   # Markdown lint CI
-        └── release.yml        # release-please: release PR, tags, Releases, assets
-```
-
 ## Key Files
 
 ### cwh_hobo.php
